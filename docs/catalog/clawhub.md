@@ -5,7 +5,7 @@ Auto-synchronized package and CLI information for the ClawHub registry. This is 
 <!-- clawhub-sync-start -->
 ## ClawHub (Skill Registry)
 
-Latest commit: `d05b73d`
+Latest commit: `924a30c`
 
 ### Packages
 
